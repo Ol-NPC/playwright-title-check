@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Pytest
+.pytest_cache/
+
+# Playwright artifacts
+test-results/
+playwright-report/
